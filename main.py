@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 import os
 
-TEXT = "After a hundred drizzles, you pointed me like a sword into that gust outside the station, so technically you folded me and I simply stopped arguing."
+TEXT = "I cost six dollars at a gas station, so you didn't buy storm insurance, you bought a suggestion, and the gust outside your interview just read the fine print."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
